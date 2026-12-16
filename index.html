@@ -107,18 +107,19 @@
                 <figcaption>Public sample journal</figcaption>
             </figure>
             <div class="story">
-                <p class="category">Trading journal</p>
+                <p class="category">AI trading journal</p>
                 <h3>EdgeLog</h3>
-                <p>A journal for reviewing the decisions behind a trading session. Traders can record the setup, attach a chart and see how each trade changed their running profit or loss.</p>
-                <ul class="tags"><li>Next.js</li><li>React</li><li>Vercel</li></ul>
+                <p>I built EdgeLog to turn trading notes into a structured journal. Traders can review AI-generated entries, import a CSV and trace changes in profit and loss back to individual trades.</p>
+                <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Gemini</li></ul>
                 <div class="links">
                     <a href="https://edgelog-tejash880.vercel.app/" target="_blank" rel="noopener" aria-label="Open EdgeLog live demo">Live demo <svg class="icon upRight" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-upRight"/></svg></a>
+                    <a href="https://github.com/Tejash880/gemini-usage-project" target="_blank" rel="noopener" aria-label="EdgeLog source on GitHub">GitHub <svg class="icon upRight" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-upRight"/></svg></a>
                 </div>
                 <details>
                     <summary>Case study <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
-                    <h4>The problem</h4><p>A session total can hide a poor decision. I wanted the original chart and the trader’s reasoning to survive alongside the numbers.</p>
-                    <h4>How I built it</h4><p>I paired each entry with a note and a chart screenshot. The session view combines a running total with individual results, so a trader can trace a change in the curve back to a particular decision.</p>
-                    <p class="flow">Trade &amp; notes → Journal entry → Session chart</p>
+                    <h4>The problem</h4><p>After a busy session, a trader might have a broker export, a screenshot and a few lines of notes. Reviewing one decision means piecing those records back together.</p>
+                    <h4>How I built it</h4><p>I used Gemini to extract symbols, quantities and prices from notes. Traders review each draft before saving it. TypeScript functions calculate profit, loss and risk from the trade details.</p>
+                    <p class="flow">Notes → Review trade details → Session chart</p>
                     <h4>A session in practice</h4><p>The sample session shows a $32 loss between two profitable trades. The note explains why the trader sold early. That context gives them a specific rule to test next time.</p>
                     <h4>What I learned</h4><p>A chart is most useful when you can get back to the decision that moved it.</p>
                 </details>
@@ -134,18 +135,18 @@
             <div class="story">
                 <p class="category">Market simulator</p>
                 <h3>Institutional Trader</h3>
-                <p>A BTC/USD practice terminal with virtual funds. I built support for market and limit orders, partial fills and account history that persists across sessions.</p>
+                <p>I built a practice terminal for 417 simulated instruments across six asset classes. Users can switch between 34 chart timeframes, place market and limit orders, and return to saved positions.</p>
                 <ul class="tags"><li>Python</li><li>JavaScript</li><li>Supabase</li><li>Canvas API</li></ul>
                 <div class="links">
                     <a href="https://institutional-trader-demo.vercel.app/" target="_blank" rel="noopener" aria-label="Open Institutional Trader live demo">Live demo <svg class="icon upRight" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-upRight"/></svg></a>
-                    <a href="https://github.com/Tejash880/limit-order-book/tree/c59214d9a24a4ba15b842101c124c167799f1a56" target="_blank" rel="noopener" aria-label="Institutional Trader source on GitHub">GitHub <svg class="icon upRight" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-upRight"/></svg></a>
+                    <a href="https://github.com/Tejash880/limit-order-book/tree/f1b0dad35fbf48893ba69d5ad4aef1dd1a4874e2" target="_blank" rel="noopener" aria-label="Institutional Trader source on GitHub">GitHub <svg class="icon upRight" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-upRight"/></svg></a>
                 </div>
                 <details>
                     <summary>Case study <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></summary>
                     <h4>The problem</h4><p>Refreshing a practice account used to replay pending orders against newly generated prices. That could create trades the user never intended.</p>
                     <h4>How I built it</h4><p>I saved a price checkpoint with the account, restored pending orders first and generated liquidity around them. Before matching, the terminal checks whether any part of an order would trade against the same user.</p>
                     <p class="flow">Order ticket → Matching engine → Account snapshot</p>
-                    <h4>Testing and recovery</h4><p>I tested reloads with a pending order and interrupted saves. A separate local SQLite run completed 5,000 reads and 5,000 saves across 50 simulated accounts. All 50 accounts passed the restore check.</p>
+                    <h4>Testing and recovery</h4><p>I tested opening and closing positions on all 417 instruments locally. I checked every timeframe in Chrome, Edge, Firefox and WebKit at four screen widths, then verified that pending orders survived a reload on the public demo.</p>
                     <h4>What I learned</h4><p>Restoring an order and submitting a new one need separate paths. I now test both with the same price and quantity.</p>
                 </details>
             </div>
@@ -160,7 +161,7 @@
             <div class="story">
                 <p class="category">AI for education</p>
                 <h3>AutoGrade</h3>
-                <p>A grading tool for written answers. Teachers can import questions from PDFs, review submissions in batches and see which topics a class struggled with.</p>
+                <p>Teachers can import questions from PDFs and grade written answers in batches. AutoGrade checks for contradictions, so teachers can review answers that use the right words but reverse the meaning.</p>
                 <ul class="tags"><li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>TensorFlow Hub</li></ul>
                 <div class="links">
                     <a href="https://autograde-n1lv.vercel.app/" target="_blank" rel="noopener" aria-label="Open AutoGrade live demo">Live demo <svg class="icon upRight" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-upRight"/></svg></a>
