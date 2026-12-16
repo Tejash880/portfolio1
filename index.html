@@ -82,7 +82,7 @@
                 <a href="https://codolio.com/profile/Tejash" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Codolio" title="Codolio">
                         <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
                     </a>
-                <a href="mailto:hazaritejash@gmail.com"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-mail"/></svg> Email me</a>
+                <a id="email-me" href="#contact"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-mail"/></svg> Email me</a>
             </div>
         </div>
         <div class="portrait">
@@ -252,5 +252,19 @@
         <div class="end"><span>© 2026 Hazari Tejash</span><a href="#hero">Back to top ↑</a></div>
     </div>
 </footer>
+<dialog id="email-options" aria-labelledby="email-title">
+    <form method="dialog">
+        <h2 id="email-title">Email Tejash</h2>
+        <button aria-label="Close email options">×</button>
+    </form>
+    <p id="recipient"></p>
+    <div class="compose">
+        <a id="gmail" target="_blank" rel="noopener noreferrer">Compose in Gmail ↗</a>
+        <a id="outlook" target="_blank" rel="noopener noreferrer">Compose in Outlook ↗</a>
+        <a id="mail-app">Open default email app</a>
+        <button id="copy-recipient">Copy email address</button>
+    </div>
+    <p role="status"></p>
+</dialog>
 </body>
 </html>

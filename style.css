@@ -132,6 +132,17 @@ footer h2+p{margin:20px 0;max-width:555px}
 .email a{font-size:clamp(18px,3vw,32px);font-weight:550;letter-spacing:-.035em}
 .email button:hover{background:#243657}
 #status{font-size:14px}
+#email-options{width:min(380px,92vw);padding:22px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:18px}
+#email-options::backdrop{background:rgba(6,16,35,.58)}
+#email-options form{display:flex;align-items:center;justify-content:space-between}
+#email-options form button{font-size:26px}
+#email-title{font-size:24px}
+#recipient{color:var(--body);overflow-wrap:anywhere;user-select:all}
+.compose{display:grid;gap:9px;margin-top:18px}
+.compose>*{display:block;text-align:center;border:1px solid var(--line);border-radius:9px;width:100%;height:auto;padding:11px 6px;font:550 15px/1.5 Geist,Arial,sans-serif}
+.compose>*:hover{background:var(--soft)}
+#gmail{background:var(--blue);color:var(--paper)}
+#email-options [role=status]:not(:empty){margin-top:12px;font-size:14px;color:var(--teal)}
 footer .links{margin:20px 0 56px}
 footer .links a{color:#e6eeff}
 .end{border-top:1px solid #354562;padding-top:24px;font-size:14px;justify-content:space-between}
