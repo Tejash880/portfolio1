@@ -398,7 +398,7 @@
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.1em;
-            color: var(--gold);
+            color: #785a15;
             background: rgba(201,169,89,0.1);
             padding: 4px 12px;
             border-radius: 4px;
@@ -420,136 +420,6 @@
             margin-bottom: 24px;
         }
 
-        .project-narrative {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 24px;
-            margin-bottom: 28px;
-        }
-
-        .narrative-block h4 {
-            font-size: 0.75rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--navy);
-            margin-bottom: 8px;
-        }
-
-        .narrative-block p {
-            font-size: 0.875rem;
-            color: var(--dark-gray);
-            line-height: 1.7;
-        }
-
-        /* AutoGrade Stats */
-        .autograde-stats {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 16px;
-            margin-bottom: 28px;
-        }
-
-        .ag-stat {
-            background: linear-gradient(135deg, var(--off-white), var(--light-gray));
-            border: 1px solid var(--border);
-            border-radius: var(--radius);
-            padding: 20px;
-            text-align: center;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .ag-stat:hover {
-            transform: translateY(-2px);
-            box-shadow: var(--shadow-md);
-        }
-
-        .ag-stat-number {
-            font-size: 1.5rem;
-            font-weight: 800;
-            color: var(--navy);
-            letter-spacing: -0.03em;
-        }
-
-        .ag-stat-label {
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            margin-top: 4px;
-        }
-
-        /* AI Pipeline */
-        .ai-pipeline {
-            background: var(--navy-deep);
-            border-radius: var(--radius-lg);
-            padding: 32px;
-            margin-bottom: 28px;
-            color: var(--white);
-        }
-
-        .pipeline-title {
-            font-size: 0.75rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--gold);
-            margin-bottom: 20px;
-        }
-
-        .pipeline-grid {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 12px;
-        }
-
-        .pipeline-item {
-            background: rgba(255,255,255,0.06);
-            border: 1px solid rgba(255,255,255,0.1);
-            border-radius: var(--radius);
-            padding: 16px 12px;
-            text-align: center;
-            transition: background 0.2s ease;
-        }
-
-        .pipeline-item:hover {
-            background: rgba(255,255,255,0.12);
-        }
-
-        .pipeline-weight {
-            font-size: 1.25rem;
-            font-weight: 800;
-            color: var(--gold);
-        }
-
-        .pipeline-name {
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: rgba(255,255,255,0.8);
-            margin-top: 6px;
-        }
-
-        .pipeline-desc {
-            font-size: 0.6875rem;
-            color: rgba(255,255,255,0.45);
-            margin-top: 4px;
-            line-height: 1.4;
-        }
-
-        .pipeline-formula {
-            margin-top: 20px;
-            padding: 14px 20px;
-            background: rgba(255,255,255,0.04);
-            border: 1px solid rgba(201,169,89,0.25);
-            border-radius: 6px;
-            font-family: 'Courier New', monospace;
-            font-size: 0.8rem;
-            color: var(--gold);
-            text-align: center;
-            letter-spacing: 0.03em;
-        }
-
         /* Feature Highlights */
         .feature-highlights {
             display: grid;
@@ -568,11 +438,6 @@
 
         .feature-item:hover {
             box-shadow: var(--shadow-sm);
-        }
-
-        .feature-icon {
-            font-size: 1.25rem;
-            margin-bottom: 8px;
         }
 
         .feature-name {
@@ -689,6 +554,7 @@
         }
 
         .btn-project {
+            white-space: nowrap;
             display: inline-flex;
             align-items: center;
             gap: 6px;
@@ -717,6 +583,8 @@
         }
 
         .project-card {
+            display: flex;
+            flex-direction: column;
             background: var(--white);
             border: 1px solid var(--border);
             border-radius: var(--radius-lg);
@@ -745,6 +613,9 @@
         }
 
         .project-card-footer {
+            margin-top: auto;
+            gap: 12px;
+            flex-wrap: wrap;
             display: flex;
             justify-content: space-between;
             align-items: flex-end;
@@ -968,11 +839,8 @@
 
             .about-grid { grid-template-columns: 1fr; gap: 32px; }
             .skills-grid { grid-template-columns: 1fr; }
-            .project-narrative { grid-template-columns: 1fr; }
             .projects-grid { grid-template-columns: 1fr; }
             .achievements-grid { grid-template-columns: 1fr; }
-            .autograde-stats { grid-template-columns: repeat(2, 1fr); }
-            .pipeline-grid { grid-template-columns: repeat(2, 1fr); }
             .feature-highlights { grid-template-columns: 1fr; }
             .codolio-stats-row { grid-template-columns: repeat(2, 1fr); }
             .codolio-header { flex-direction: column; align-items: flex-start; gap: 12px; }
@@ -994,8 +862,6 @@
             .project-footer { flex-direction: column; gap: 16px; align-items: flex-start; }
             .project-card-footer { flex-direction: column; gap: 12px; align-items: flex-start; }
             .project-card .tech-badges { max-width: 100%; }
-            .autograde-stats { grid-template-columns: repeat(2, 1fr); }
-            .pipeline-grid { grid-template-columns: 1fr; }
             .ai-pipeline { padding: 20px; }
             .codolio-card { padding: 24px; }
             .codolio-embed iframe { height: 400px; }
@@ -1162,223 +1028,79 @@
 </section>
 
 <!-- ================================
-     FEATURED PROJECT: AUTOGRADE
+     PROJECTS
      ================================ -->
 <section class="section section-alt" id="projects">
     <div class="container fade-up">
         <div class="section-line"></div>
         <h2 class="section-title">Projects</h2>
-        <p class="section-subtitle">Production-grade applications I've designed and built end-to-end</p>
+        <p class="section-subtitle">Three applications I built for trade analysis, market simulation, and education.</p>
 
-        <div class="featured-project">
+        <article class="featured-project">
             <span class="featured-label">★ Featured Project</span>
-            <h3 class="featured-title">AutoGrade</h3>
-            <p class="featured-subtitle">AI-Powered Descriptive Answer Evaluation System</p>
-
-            <!-- Performance Metrics Row -->
-            <div class="autograde-stats">
-                <div class="ag-stat">
-                    <div class="ag-stat-number">90.49%</div>
-                    <div class="ag-stat-label">NLI Accuracy (MNLI)</div>
-                </div>
-                <div class="ag-stat">
-                    <div class="ag-stat-number">92.2%</div>
-                    <div class="ag-stat-label">NLI Accuracy (SNLI)</div>
-                </div>
-                <div class="ag-stat">
-                    <div class="ag-stat-number">~0.87</div>
-                    <div class="ag-stat-label">Human Correlation (Pearson)</div>
-                </div>
-                <div class="ag-stat">
-                    <div class="ag-stat-number">75.0</div>
-                    <div class="ag-stat-label">USE STS-B (Spearman &#x2715;100)</div>
-                </div>
-            </div>
-
-            <!-- Problem / Approach / Result -->
-            <div class="project-narrative">
-                <div class="narrative-block">
-                    <h4>Problem</h4>
-                    <p>Manual grading of descriptive answers is time-consuming, inconsistent, and doesn't scale. Teachers need a reliable, automated system that understands context — not just keyword matching.</p>
-                </div>
-                <div class="narrative-block">
-                    <h4>Approach</h4>
-                    <p>Built a multi-signal AI pipeline combining Universal Sentence Encoder for deep semantic similarity, TF-IDF cosine for lexical overlap, Jaccard index for keyword matching, edit distance for structural similarity, and NLI-DeBERTa for contradiction detection — with automated PDF extraction for bulk submissions.</p>
-                </div>
-                <div class="narrative-block">
-                    <h4>Result</h4>
-                    <p>A scalable role-based academic platform with teacher/student portals, classroom management with invite codes, section-based assignments with deadlines, batch grading with real-time SSE streaming, analytics dashboards with leaderboards, and intelligent scoring workflows.</p>
-                </div>
-            </div>
-
-            <!-- AI Scoring Pipeline -->
-            <div class="ai-pipeline">
-                <div class="pipeline-title">&#x26A1; AI Scoring Pipeline &mdash; Weighted Ensemble</div>
-                <div class="pipeline-grid">
-                    <div class="pipeline-item">
-                        <div class="pipeline-weight">70%</div>
-                        <div class="pipeline-name">Semantic (USE)</div>
-                        <div class="pipeline-desc">Universal Sentence Encoder deep embeddings</div>
-                        <div class="pipeline-desc" style="margin-top:6px;color:rgba(201,169,89,0.7);font-size:0.65rem">STS-B Spearman: 75.0</div>
-                    </div>
-                    <div class="pipeline-item">
-                        <div class="pipeline-weight">10%</div>
-                        <div class="pipeline-name">TF-IDF Cosine</div>
-                        <div class="pipeline-desc">Lexical overlap with bigram weighting</div>
-                        <div class="pipeline-desc" style="margin-top:6px;color:rgba(201,169,89,0.7);font-size:0.65rem">sklearn TfidfVectorizer, max 1000 features</div>
-                    </div>
-                    <div class="pipeline-item">
-                        <div class="pipeline-weight">10%</div>
-                        <div class="pipeline-name">Word Ratio</div>
-                        <div class="pipeline-desc">Answer completeness vs reference length</div>
-                        <div class="pipeline-desc" style="margin-top:6px;color:rgba(201,169,89,0.7);font-size:0.65rem">Penalises under-answered responses</div>
-                    </div>
-                    <div class="pipeline-item">
-                        <div class="pipeline-weight">5%</div>
-                        <div class="pipeline-name">Jaccard</div>
-                        <div class="pipeline-desc">Keyword intersection over union</div>
-                        <div class="pipeline-desc" style="margin-top:6px;color:rgba(201,169,89,0.7);font-size:0.65rem">Stop-words filtered keyword sets</div>
-                    </div>
-                    <div class="pipeline-item">
-                        <div class="pipeline-weight">5%</div>
-                        <div class="pipeline-name">Edit Distance</div>
-                        <div class="pipeline-desc">Structural similarity via Levenshtein</div>
-                        <div class="pipeline-desc" style="margin-top:6px;color:rgba(201,169,89,0.7);font-size:0.65rem">Normalised by max string length</div>
-                    </div>
-                </div>
-                <div class="pipeline-formula">score = 0.70&middot;USE + 0.10&middot;TF-IDF + 0.10&middot;WordRatio + 0.05&middot;Jaccard + 0.05&middot;EditDist</div>
-            </div>
-
-            <!-- Model Benchmark Callout -->
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px;">
-                <div style="background:linear-gradient(135deg,#1B2A4A,#0F1A2E);border-radius:10px;padding:22px;color:white;border:1px solid rgba(201,169,89,0.2);">
-                    <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#C9A959;margin-bottom:10px;">&#x26A1; NLI Guard &mdash; DeBERTa-v3-large</div>
-                    <div style="display:flex;gap:20px;">
-                        <div>
-                            <div style="font-size:1.4rem;font-weight:800;color:white;">90.49%</div>
-                            <div style="font-size:0.7rem;color:rgba(255,255,255,0.5);margin-top:2px;">MNLI Mismatched</div>
-                        </div>
-                        <div>
-                            <div style="font-size:1.4rem;font-weight:800;color:white;">92.20%</div>
-                            <div style="font-size:0.7rem;color:rgba(255,255,255,0.5);margin-top:2px;">SNLI Test Set</div>
-                        </div>
-                    </div>
-                    <div style="margin-top:10px;font-size:0.75rem;color:rgba(255,255,255,0.4);line-height:1.5;">Detects contradictions &gt;60% confidence &rarr; auto-zero marks. Source: HuggingFace cross-encoder/nli-deberta-v3-large.</div>
-                </div>
-                <div style="background:linear-gradient(135deg,#1B2A4A,#0F1A2E);border-radius:10px;padding:22px;color:white;border:1px solid rgba(201,169,89,0.2);">
-                    <div style="font-size:0.65rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#C9A959;margin-bottom:10px;">&#x1F4CA; ASAG Human Agreement</div>
-                    <div style="display:flex;gap:20px;">
-                        <div>
-                            <div style="font-size:1.4rem;font-weight:800;color:white;">&sim;0.87</div>
-                            <div style="font-size:0.7rem;color:rgba(255,255,255,0.5);margin-top:2px;">Pearson r (typical)</div>
-                        </div>
-                        <div>
-                            <div style="font-size:1.4rem;font-weight:800;color:white;">75.0</div>
-                            <div style="font-size:0.7rem;color:rgba(255,255,255,0.5);margin-top:2px;">USE STS-B Spearman</div>
-                        </div>
-                    </div>
-                    <div style="margin-top:10px;font-size:0.75rem;color:rgba(255,255,255,0.4);line-height:1.5;">AI vs human grader correlation 0.80&ndash;0.96 (ASAG literature). 10% entailment bonus when confidence &gt;85%. Source: NIH / ResearchGate ASAG benchmarks.</div>
-                </div>
-            </div>
-
-            <!-- Platform Features -->
+            <h3 class="featured-title">EdgeLog</h3>
+            <p class="featured-subtitle">A trading journal that connects each trade’s outcome to the decision behind it. Traders can review their setups, compare results by strategy or time of day, and write down what they’d change next time.</p>
             <div class="feature-highlights">
                 <div class="feature-item">
-                    <div class="feature-icon">🛡️</div>
-                    <div class="feature-name">NLI Contradiction Guard</div>
-                    <div class="feature-desc">DeBERTa-v3-large NLI model detects factual contradictions — answers scoring &gt;60% contradiction probability are auto-flagged with zero marks.</div>
+                    <h4 class="feature-name">Trade journal</h4>
+                    <p class="feature-desc">Record entries and exits across stocks, forex, crypto, futures, and options.</p>
                 </div>
                 <div class="feature-item">
-                    <div class="feature-icon">📄</div>
-                    <div class="feature-name">Smart PDF Extraction</div>
-                    <div class="feature-desc">Auto-parses student PDFs into per-question answers using regex-based splitting, and teacher PDFs into Q&A pairs for bulk question import.</div>
+                    <h4 class="feature-name">Performance tracking</h4>
+                    <p class="feature-desc">Track net profit and loss, win rate, and how each trade changed the session total.</p>
                 </div>
                 <div class="feature-item">
-                    <div class="feature-icon">📊</div>
-                    <div class="feature-name">Analytics Dashboard</div>
-                    <div class="feature-desc">Teacher analytics with per-question stats, section-wise performance, 5-bucket score distribution, student leaderboard, and submission rate tracking.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">⚡</div>
-                    <div class="feature-name">Real-time Batch Grading</div>
-                    <div class="feature-desc">Server-Sent Events stream grading results question-by-question, giving students live progress feedback during bulk submissions.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">🏫</div>
-                    <div class="feature-name">Classroom Management</div>
-                    <div class="feature-desc">Teachers create classrooms with auto-generated invite codes, organize questions into deadline-bound sections, and track enrollments.</div>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">🔄</div>
-                    <div class="feature-name">Upsert Submissions</div>
-                    <div class="feature-desc">Students can re-submit answers — the system updates scores in-place, preserving submission history and latest grades per question.</div>
+                    <h4 class="feature-name">Chart review</h4>
+                    <p class="feature-desc">Keep a chart screenshot alongside each trade so the original setup is easy to revisit.</p>
                 </div>
             </div>
-
             <div class="project-footer">
                 <div class="tech-badges">
-                    <span class="tech-badge">Flask</span>
-                    <span class="tech-badge">Python</span>
-                    <span class="tech-badge">SQLAlchemy</span>
-                    <span class="tech-badge">TensorFlow Hub (USE)</span>
-                    <span class="tech-badge">DeBERTa-v3 NLI</span>
-                    <span class="tech-badge">scikit-learn</span>
-                    <span class="tech-badge">NLTK</span>
-                    <span class="tech-badge">SSE Streaming</span>
-                    <span class="tech-badge">JavaScript</span>
-                    <span class="tech-badge">HTML/CSS</span>
+                    <span class="tech-badge">Next.js</span>
+                    <span class="tech-badge">React</span>
+                    <span class="tech-badge">Vercel</span>
                 </div>
-                <a href="https://autograde-n1lv.vercel.app/login" target="_blank" class="btn-project">
+                <a href="https://edgelog-tejash880.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project" aria-label="View EdgeLog live in a new tab">
                     View Live
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
                 </a>
             </div>
-        </div>
+        </article>
 
-        <!-- OTHER PROJECTS -->
         <div class="projects-grid">
-            <!-- AI Doctor Assistant -->
-            <div class="project-card">
-                <h3 class="project-card-title">AI Doctor Assistant</h3>
-                <p class="project-card-desc">
-                    A full-stack clinical telehealth and digital prescription platform engineered for patient adherence. Features a two-way multimodal voice interface via the <strong>Web Speech API (ASR/TTS)</strong> with calibrated physician audio, automated drug-drug interaction screening with <strong>RxNorm</strong> standard codes, and an interactive 4-phase daily circadian dosage adherence tracker.
-                </p>
+            <article class="project-card">
+                <h3 class="project-card-title">Institutional Trader</h3>
+                <p class="project-card-desc">A BTC/USD practice terminal with a simulated limit order book. Users can place market and limit orders, watch partial fills on a candlestick chart, and review positions and trade history in a personal demo account. All trades use virtual funds.</p>
                 <div class="project-card-footer">
                     <div class="tech-badges">
-                        <span class="tech-badge">React 19</span>
-                        <span class="tech-badge">TypeScript</span>
-                        <span class="tech-badge">FastAPI</span>
                         <span class="tech-badge">Python</span>
-                        <span class="tech-badge">Web Speech API</span>
-                        <span class="tech-badge">RxNorm</span>
-                        <span class="tech-badge">Tailwind CSS</span>
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">Supabase</span>
+                        <span class="tech-badge">Canvas API</span>
                     </div>
-                    <a href="https://ai-doctor-assistant-lemon.vercel.app/" target="_blank" class="btn-project">
+                    <a href="https://institutional-trader-demo.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project" aria-label="View Institutional Trader live in a new tab">
                         View Live
-                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
                     </a>
                 </div>
-            </div>
+            </article>
 
-            <!-- TextBehindVideo -->
-            <div class="project-card">
-                <h3 class="project-card-title">TextBehindVideo</h3>
-                <p class="project-card-desc">
-                    A cloud-integrated video processing platform that automates rotoscoping — users layer animated text behind subjects without manual masking, powered by Cloudinary AI background removal. Features synchronized multi-layer compositing and <strong>60fps</strong> preview rendering with Framer Motion.
-                </p>
+            <article class="project-card">
+                <h3 class="project-card-title">AutoGrade</h3>
+                <p class="project-card-desc">An answer evaluation platform for teachers and students at GRIET. Teachers can import questions from PDFs and review class performance. The grading system compares written answers with reference answers and flags factual contradictions.</p>
                 <div class="project-card-footer">
                     <div class="tech-badges">
-                        <span class="tech-badge">Next.js</span>
-                        <span class="tech-badge">Cloudinary AI</span>
-                        <span class="tech-badge">Framer Motion</span>
-                        <span class="tech-badge">Tailwind CSS</span>
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Flask</span>
+                        <span class="tech-badge">PostgreSQL</span>
+                        <span class="tech-badge">DeBERTa</span>
                     </div>
-                    <a href="https://text-behind-video.vercel.app/" target="_blank" class="btn-project">
+                    <a href="https://autograde-n1lv.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-project" aria-label="View AutoGrade live in a new tab">
                         View Live
-                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
                     </a>
                 </div>
-            </div>
+            </article>
         </div>
     </div>
 </section>
